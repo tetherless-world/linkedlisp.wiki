@@ -1,7 +1,7 @@
 # Built-in functions in Linked LISP.
 
 ## Control Flow
-  * [[if]]]
+  * [[if]]
   * [[loop]]
   * [[for]]
   * [[progn]]
